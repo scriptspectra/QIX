@@ -48,7 +48,7 @@ STOPWORDS = set([
     # Project-specific
     "sri","lanka","media","president","minister","monday","tuesday","wednesday","thursday","friday",
     "saturday","sunday","has","will","its","been","said","million","meta","new","one","first", "adaderana", "hot", "lk", "due",
-    "reddit", "people", 
+    "reddit", "people", "country", "ft", "dailymirror", "newswire", "newsfirst", "us", "general", 
 ])
 
 

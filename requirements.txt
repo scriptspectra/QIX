@@ -11,3 +11,10 @@ sqlmodel
 textblob
 langdetect
 pytrends
+sentence-transformers 
+hdbscan 
+faiss-cpu 
+transformers 
+scipy
+hdbscan
+transformers
