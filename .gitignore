@@ -11,11 +11,18 @@ venv/
 ENV/
 env/
 
+faiss.index
+news_embeddings.pkl
+news_embeddings.npy.pkl
+si_news_embeddings.npy.pkl
+ta_news_embeddings.npy.pkl
+
 # Heavy / model / FAISS / ML files
 *.pkl
 *.index
 *.pt
 *.pth
+*.npy.pkl
 
 # Jupyter
 .ipynb_checkpoints/
