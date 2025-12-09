@@ -1,9 +1,11 @@
 import time
-from ..crud import create_news_item
-from ..schemas import NewsItemCreate
+from ..crud import create_news_item, create_sinhala_news_item, create_tamil_news_item
+from ..schemas import NewsItemCreate, SinhalaNewsItemCreate, TamilNewsItemCreate
 from .adaderana_scraper import scrape_news as scrape_adaderana
 from .esana_scraper import scrape_esana
 from .rapid_api import scrape_rapidapi_news
+from .sinhala_scraper import run_scraper as scrape_sinhala_news  # Import Sinhala scraper
+from .tamil_scraper import run_scraper as scrape_tamil_news  # Import Tamil scraper
 from ..config import SCRAPE_INTERVAL_MINUTES
 
 
@@ -13,6 +15,8 @@ def run_scraper():
     while True:
         try:
             all_news = []
+            all_sinhala_news = []
+            all_tamil_news = []
 
             # --- Adaderana ---
             try:
@@ -38,7 +42,23 @@ def run_scraper():
             except Exception as e:
                 print(f"❌ RapidAPI scraping error: {e}")
 
-            # --- INSERT TO DATABASE ---
+            # --- Sinhala News ---
+            try:
+                sinhala_news = scrape_sinhala_news()  # This will run your Sinhala scraper
+                print(f"Sinhala fetched: {len(sinhala_news)} articles")
+                all_sinhala_news.extend(sinhala_news)
+            except Exception as e:
+                print(f"❌ Sinhala scraping error: {e}")
+
+            # --- Tamil News ---
+            try:
+                tamil_news = scrape_tamil_news()  # This will run your Tamil scraper
+                print(f"Tamil fetched: {len(tamil_news)} articles")
+                all_tamil_news.extend(tamil_news)
+            except Exception as e:
+                print(f"❌ Tamil scraping error: {e}")
+
+            # --- INSERT ENGLISH/GENERAL NEWS TO DATABASE ---
             inserted = 0
             for news in all_news:
                 try:
@@ -46,9 +66,29 @@ def run_scraper():
                     create_news_item(item)
                     inserted += 1
                 except Exception as e:
-                    print(f"❌ DB insert error: {e}")
+                    print(f"❌ DB insert error (general news): {e}")
 
-            print(f"✅ Cycle complete — {inserted} news items processed.")
+            # --- INSERT SINHALA NEWS TO DATABASE ---
+            inserted_sinhala = 0
+            for news in all_sinhala_news:
+                try:
+                    item = SinhalaNewsItemCreate(**news)
+                    create_sinhala_news_item(item)
+                    inserted_sinhala += 1
+                except Exception as e:
+                    print(f"❌ DB insert error (Sinhala news): {e}")
+
+            # --- INSERT TAMIL NEWS TO DATABASE ---
+            inserted_tamil = 0
+            for news in all_tamil_news:
+                try:
+                    item = TamilNewsItemCreate(**news)
+                    create_tamil_news_item(item)
+                    inserted_tamil += 1
+                except Exception as e:
+                    print(f"❌ DB insert error (Tamil news): {e}")
+
+            print(f"✅ Cycle complete — {inserted} general news, {inserted_sinhala} Sinhala news, {inserted_tamil} Tamil news processed.")
 
         except Exception as e:
             print(f"❌ Scraper cycle failed: {e}")

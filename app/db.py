@@ -48,3 +48,37 @@ class StabilitySnapshot(SQLModel, table=True):
     top_keywords: list = Field(sa_column=Column(SA_JSON), default=[])
     total_items: int = Field(default=0)
     last_snapshot_path: Optional[str] = None
+
+class SinhalaNewsItem(SQLModel, table=True):
+    __table_args__ = (UniqueConstraint("title", "description", name="uix_sinhala_title_description"),)
+
+    id: Optional[int] = Field(default=None, primary_key=True)
+    title: str
+    description: str
+    date: str
+    time: str
+    source: Optional[str] = None
+    category: Optional[str] = None
+    url: Optional[str] = None
+    word_count: Optional[int] = None
+    language: Optional[str] = "si"
+    sentiment: Optional[float] = None
+    thumbnail_url: Optional[str] = None      # <-- add this
+    comments_count: Optional[int] = None    # <-- add this
+
+class TamilNewsItem(SQLModel, table=True):
+    __table_args__ = (UniqueConstraint("title", "description", name="uix_tamil_title_description"),)
+
+    id: Optional[int] = Field(default=None, primary_key=True)
+    title: str
+    description: str
+    date: str
+    time: str
+    source: Optional[str] = None
+    category: Optional[str] = None
+    url: Optional[str] = None
+    word_count: Optional[int] = None
+    language: Optional[str] = "ta"
+    sentiment: Optional[float] = None
+    thumbnail_url: Optional[str] = None
+    comments_count: Optional[int] = None

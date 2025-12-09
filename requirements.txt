@@ -18,3 +18,5 @@ transformers
 scipy
 hdbscan
 transformers
+nltk
+scikit-learn

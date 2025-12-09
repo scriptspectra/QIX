@@ -1,0 +1,638 @@
+{
+  "Technology": {
+    "top_keywords": [
+      {
+        "token": "meta",
+        "score": 12.0
+      },
+      {
+        "token": "will",
+        "score": 10.0
+      },
+      {
+        "token": "company",
+        "score": 7.0
+      },
+      {
+        "token": "said",
+        "score": 7.0
+      },
+      {
+        "token": "social",
+        "score": 7.0
+      },
+      {
+        "token": "media",
+        "score": 7.0
+      },
+      {
+        "token": "ban",
+        "score": 7.0
+      },
+      {
+        "token": "artificial",
+        "score": 7.0
+      },
+      {
+        "token": "intelligence",
+        "score": 7.0
+      },
+      {
+        "token": "apple",
+        "score": 6.0
+      }
+    ],
+    "history": {
+      "meta": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 12.0
+        }
+      ],
+      "will": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 10.0
+        }
+      ],
+      "company": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "said": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "social": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "media": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "ban": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "artificial": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "intelligence": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "apple": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 6.0
+        }
+      ]
+    }
+  },
+  "Entertainment": {
+    "top_keywords": [
+      {
+        "token": "netflix",
+        "score": 11.0
+      },
+      {
+        "token": "first",
+        "score": 9.0
+      },
+      {
+        "token": "miss",
+        "score": 9.0
+      },
+      {
+        "token": "one",
+        "score": 8.0
+      },
+      {
+        "token": "streaming",
+        "score": 7.0
+      },
+      {
+        "token": "film",
+        "score": 7.0
+      },
+      {
+        "token": "2025",
+        "score": 6.0
+      },
+      {
+        "token": "universe",
+        "score": 6.0
+      },
+      {
+        "token": "star",
+        "score": 5.0
+      },
+      {
+        "token": "warner",
+        "score": 4.0
+      }
+    ],
+    "history": {
+      "netflix": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 11.0
+        }
+      ],
+      "first": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 9.0
+        }
+      ],
+      "miss": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 9.0
+        }
+      ],
+      "one": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 8.0
+        }
+      ],
+      "streaming": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "film": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "2025": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 6.0
+        }
+      ],
+      "universe": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 6.0
+        }
+      ],
+      "star": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 5.0
+        }
+      ],
+      "warner": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 4.0
+        }
+      ]
+    }
+  },
+  "Hot": {
+    "top_keywords": [
+      {
+        "token": "sri",
+        "score": 148.0
+      },
+      {
+        "token": "lanka",
+        "score": 136.0
+      },
+      {
+        "token": "disaster",
+        "score": 66.0
+      },
+      {
+        "token": "cyclone",
+        "score": 58.0
+      },
+      {
+        "token": "relief",
+        "score": 52.0
+      },
+      {
+        "token": "ditwah",
+        "score": 50.0
+      },
+      {
+        "token": "president",
+        "score": 50.0
+      },
+      {
+        "token": "due",
+        "score": 44.0
+      },
+      {
+        "token": "affected",
+        "score": 43.0
+      },
+      {
+        "token": "weather",
+        "score": 42.0
+      }
+    ],
+    "history": {
+      "sri": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 148.0
+        }
+      ],
+      "lanka": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 136.0
+        }
+      ],
+      "disaster": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 66.0
+        }
+      ],
+      "cyclone": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 58.0
+        }
+      ],
+      "relief": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 52.0
+        }
+      ],
+      "ditwah": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 50.0
+        }
+      ],
+      "president": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 50.0
+        }
+      ],
+      "due": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 44.0
+        }
+      ],
+      "affected": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 43.0
+        }
+      ],
+      "weather": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 42.0
+        }
+      ]
+    }
+  },
+  "General": {
+    "top_keywords": [
+      {
+        "token": "2025",
+        "score": 116.0
+      },
+      {
+        "token": "december",
+        "score": 56.0
+      },
+      {
+        "token": "sri",
+        "score": 52.0
+      },
+      {
+        "token": "lanka",
+        "score": 44.0
+      },
+      {
+        "token": "cyclone",
+        "score": 42.0
+      },
+      {
+        "token": "news",
+        "score": 34.0
+      },
+      {
+        "token": "1st",
+        "score": 34.0
+      },
+      {
+        "token": "saturday",
+        "score": 30.0
+      },
+      {
+        "token": "ditwah",
+        "score": 30.0
+      },
+      {
+        "token": "disaster",
+        "score": 30.0
+      }
+    ],
+    "history": {
+      "2025": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 116.0
+        }
+      ],
+      "december": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 56.0
+        }
+      ],
+      "sri": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 52.0
+        }
+      ],
+      "lanka": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 44.0
+        }
+      ],
+      "cyclone": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 42.0
+        }
+      ],
+      "news": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 34.0
+        }
+      ],
+      "1st": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 34.0
+        }
+      ],
+      "saturday": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 30.0
+        }
+      ],
+      "ditwah": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 30.0
+        }
+      ],
+      "disaster": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 30.0
+        }
+      ]
+    }
+  },
+  "Business": {
+    "top_keywords": [
+      {
+        "token": "sri",
+        "score": 11.0
+      },
+      {
+        "token": "lanka",
+        "score": 10.0
+      },
+      {
+        "token": "exchange",
+        "score": 6.0
+      },
+      {
+        "token": "tea",
+        "score": 6.0
+      },
+      {
+        "token": "association",
+        "score": 6.0
+      },
+      {
+        "token": "colombo",
+        "score": 4.0
+      },
+      {
+        "token": "new",
+        "score": 4.0
+      },
+      {
+        "token": "industry",
+        "score": 4.0
+      },
+      {
+        "token": "edb",
+        "score": 4.0
+      },
+      {
+        "token": "support",
+        "score": 4.0
+      }
+    ],
+    "history": {
+      "sri": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 11.0
+        }
+      ],
+      "lanka": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 10.0
+        }
+      ],
+      "exchange": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 6.0
+        }
+      ],
+      "tea": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 6.0
+        }
+      ],
+      "association": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 6.0
+        }
+      ],
+      "colombo": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 4.0
+        }
+      ],
+      "new": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 4.0
+        }
+      ],
+      "industry": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 4.0
+        }
+      ],
+      "edb": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 4.0
+        }
+      ],
+      "support": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 4.0
+        }
+      ]
+    }
+  },
+  "Sports": {
+    "top_keywords": [
+      {
+        "token": "pakistan",
+        "score": 10.0
+      },
+      {
+        "token": "sri",
+        "score": 9.0
+      },
+      {
+        "token": "series",
+        "score": 8.0
+      },
+      {
+        "token": "lanka",
+        "score": 7.0
+      },
+      {
+        "token": "tri",
+        "score": 6.0
+      },
+      {
+        "token": "first",
+        "score": 5.0
+      },
+      {
+        "token": "fifa",
+        "score": 5.0
+      },
+      {
+        "token": "t20i",
+        "score": 5.0
+      },
+      {
+        "token": "cricket",
+        "score": 4.0
+      },
+      {
+        "token": "team",
+        "score": 4.0
+      }
+    ],
+    "history": {
+      "pakistan": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 10.0
+        }
+      ],
+      "sri": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 9.0
+        }
+      ],
+      "series": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 8.0
+        }
+      ],
+      "lanka": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 7.0
+        }
+      ],
+      "tri": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 6.0
+        }
+      ],
+      "first": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 5.0
+        }
+      ],
+      "fifa": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 5.0
+        }
+      ],
+      "t20i": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 5.0
+        }
+      ],
+      "cricket": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 4.0
+        }
+      ],
+      "team": [
+        {
+          "timestamp": "2025-12-09T05:10:51.396036+00:00",
+          "score": 4.0
+        }
+      ]
+    }
+  }
+}

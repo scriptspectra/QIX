@@ -3,8 +3,10 @@
 from app.scraper.adaderana_scraper import scrape_news as scrape_adaderana
 from app.scraper.esana_scraper import scrape_esana
 from app.scraper.rapid_api import scrape_rapidapi_news
-from app.schemas import NewsItemCreate
-from app.crud import create_news_item
+from app.scraper.sinhala_scraper import run_scraper as scrape_sinhala_news
+from app.scraper.tamil_scraper import run_scraper as scrape_tamil_news  # Import Tamil scraper
+from app.schemas import NewsItemCreate, SinhalaNewsItemCreate, TamilNewsItemCreate
+from app.crud import create_news_item, create_sinhala_news_item, create_tamil_news_item
 
 def test_insert_news():
     # --- Adaderana ---
@@ -39,6 +41,30 @@ def test_insert_news():
             print(f"[RapidAPI] Inserted: {news['title']}")
     except Exception as e:
         print(f"❌ RapidAPI scraping/insert error: {e}")
+
+    # --- Sinhala news ---
+    try:
+        sinhala_news = scrape_sinhala_news()
+        print(f"Fetched {len(sinhala_news)} articles from Sinhala AdaDerana")
+        for news in sinhala_news[:5]:
+            item = SinhalaNewsItemCreate(**news)
+            create_sinhala_news_item(item)
+            print(f"[Sinhala] Inserted: {news['title']}")
+    except Exception as e:
+        print(f"❌ Sinhala scraping/insert error: {e}")
+
+    # --- Tamil news ---
+    try:
+        tamil_news = scrape_tamil_news()
+        print(f"Fetched {len(tamil_news)} articles from Tamil AdaDerana")
+        for news in tamil_news[:5]:
+            item = TamilNewsItemCreate(**news)
+            create_tamil_news_item(item)
+            print(f"[Tamil] Inserted: {news['title']}")
+    except Exception as e:
+        print(f"❌ Tamil scraping/insert error: {e}")
+        import traceback
+        traceback.print_exc()
 
 if __name__ == "__main__":
     test_insert_news()
